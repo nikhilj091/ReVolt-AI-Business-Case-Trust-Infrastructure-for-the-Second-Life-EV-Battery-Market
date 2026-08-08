@@ -1,0 +1,17 @@
+{
+  "manufacturer": "Chevrolet",
+  "model": "Bolt EV",
+  "chemistry": "Lithium-ion (NMC)",
+  "nominal_capacity_ah": 60.0,
+  "current_capacity_ah": 35.0,
+  "cycle_count": 3500,
+  "temperature": 45.0,
+  "internal_resistance": 0.055,
+  "cell_voltage_min": 3.00,
+  "cell_voltage_max": 3.90,
+  "cell_voltage_delta": 0.90,
+  "voltage": 330.0,
+  "current": 25.0,
+  "charge_rate": 2.0,
+  "discharge_rate": 3.0
+}

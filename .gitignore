@@ -1,0 +1,9 @@
+backend/venv/
+backend/__pycache__/
+*.pyc
+.env
+data/
+backend/revolt_ai.db
+frontend/.next/
+frontend/node_modules/
+models/

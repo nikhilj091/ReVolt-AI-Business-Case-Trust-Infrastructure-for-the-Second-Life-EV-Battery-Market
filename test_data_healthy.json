@@ -1,0 +1,17 @@
+{
+  "manufacturer": "Tesla",
+  "model": "Model 3 LR",
+  "chemistry": "Lithium-ion (NMC)",
+  "nominal_capacity_ah": 80.0,
+  "current_capacity_ah": 79.2,
+  "cycle_count": 50,
+  "temperature": 22.5,
+  "internal_resistance": 0.010,
+  "cell_voltage_min": 3.80,
+  "cell_voltage_max": 3.85,
+  "cell_voltage_delta": 0.05,
+  "voltage": 350.0,
+  "current": 5.0,
+  "charge_rate": 1.0,
+  "discharge_rate": 1.0
+}

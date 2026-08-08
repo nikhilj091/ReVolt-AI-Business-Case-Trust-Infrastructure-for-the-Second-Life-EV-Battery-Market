@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #05050a;
+  --color-surface: #0e0f0d;
+  --color-surface-hover: #17190f;
+  --color-foreground: #ffffff;
+  --color-muted: #90948a;
+  --color-border: rgba(255, 255, 255, 0.08);
+
+  /* Brand accent — punk-lime, swapped from the old blue */
+  --color-accent: #d7ff3f;
+  --color-accent-dim: #a8cc2e;
+  --color-accent-glow: rgba(215, 255, 63, 0.35);
+
+  /* Status colors kept distinct from the brand accent so SoH readings stay legible */
+  --color-success: #34d399;
+  --color-danger: #f43f5e;
+  --color-warning: #fb923c;
+}
+
+:root {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  background-image: radial-gradient(circle at 15% 50%, rgba(215, 255, 63, 0.045), transparent 25%),
+    radial-gradient(circle at 85% 20%, rgba(215, 255, 63, 0.03), transparent 30%),
+    radial-gradient(circle at 50% 100%, rgba(255, 255, 255, 0.02), transparent 40%);
+  background-attachment: fixed;
+}
+
+body {
+  font-family: var(--font-inter), sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-outfit), sans-serif;
+  letter-spacing: -0.02em;
+}
+
+@layer utilities {
+  .panel {
+    @apply bg-[#0e0f0d]/80 backdrop-blur-xl border border-[#ffffff14] rounded-xl overflow-hidden shadow-2xl shadow-black/50;
+  }
+
+  .sharp-panel {
+    @apply bg-[#0e0f0d]/80 backdrop-blur-xl border border-[#ffffff14] rounded-md overflow-hidden shadow-xl shadow-black/40 transition-all duration-300;
+  }
+
+  .sharp-panel:hover {
+    @apply border-[#ffffff26] shadow-[0_0_20px_#d7ff3f1a];
+  }
+
+  .interactive-item {
+    @apply transition-all duration-300 hover:bg-[#17190f];
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.2);
+  }
+}
+
+/* ---- animation utilities used by the landing page & magic components ---- */
+
+@keyframes gradient-x {
+
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.animate-gradient-x {
+  animation: gradient-x 4s ease infinite;
+}
+
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-14px) rotate(2deg);
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes blob-morph {
+
+  0%,
+  100% {
+    border-radius: 42% 58% 65% 35% / 45% 40% 60% 55%;
+  }
+
+  50% {
+    border-radius: 60% 40% 35% 65% / 55% 60% 40% 45%;
+  }
+}
+
+.animate-blob {
+  animation: blob-morph 9s ease-in-out infinite;
+}
+
+.bg-grid {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 28px 28px;
+}

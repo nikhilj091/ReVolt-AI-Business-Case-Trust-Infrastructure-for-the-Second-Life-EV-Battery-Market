@@ -1,0 +1,17 @@
+{
+  "manufacturer": "Nissan",
+  "model": "Leaf 40kWh",
+  "chemistry": "Lithium-ion (NMC)",
+  "nominal_capacity_ah": 80.0,
+  "current_capacity_ah": 62.5,
+  "cycle_count": 1200,
+  "temperature": 28.0,
+  "internal_resistance": 0.025,
+  "cell_voltage_min": 3.50,
+  "cell_voltage_max": 3.75,
+  "cell_voltage_delta": 0.25,
+  "voltage": 360.0,
+  "current": 15.0,
+  "charge_rate": 1.5,
+  "discharge_rate": 1.5
+}
